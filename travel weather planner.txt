@@ -1,0 +1,38 @@
+# User input
+
+distance_mi = float(input("Enter distance in miles: "))
+
+rain = input("Is it raining? (yes/no): ").lower()
+is_raining = rain == "yes"
+
+bike = input("Do you have a bike? (yes/no): ").lower()
+has_bike = bike == "yes"
+
+car = input("Do you have a car? (yes/no): ").lower()
+has_car = car == "yes"
+
+ride = input("Do you have a ride share app? (yes/no): ").lower()
+has_ride_share_app = ride == "yes"
+
+# Conditional statements
+
+if not distance_mi:
+    print(False)
+
+elif distance_mi <= 1:
+    if not is_raining:
+        print(True)
+    else:
+        print(False)
+
+elif distance_mi <= 6:
+    if has_bike and not is_raining:
+        print(True)
+    else:
+        print(False)
+
+else:
+    if has_car or has_ride_share_app:
+        print(True)
+    else:
+        print(False)
